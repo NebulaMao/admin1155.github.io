@@ -4,7 +4,7 @@ date: 2025-01-31 18:48:25
 tags:
 ---
 
-# 使用vLLM在本地高效部署和运行DeepSeek-R1-Distill-Qwen-32B大语言模型
+## 使用vLLM在本地高效部署和运行DeepSeek-R1-Distill-Qwen-32B大语言模型
 
 简介
 

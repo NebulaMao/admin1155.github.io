@@ -3,7 +3,6 @@ title: 使用华为开发者空间云主机编译属于自己的Linux内核
 date: 2024-10-31 18:11:35
 tags: [技术分享,华为,Linux]
 ---
-# 环境配置
 右键桌面点击**Open Terminal Here**
 ![终端](https://6.nmccl.cn.eu.org/d/onedrive/%E5%9B%BE%E7%89%87/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202024-10-31%20180412.png)
 
